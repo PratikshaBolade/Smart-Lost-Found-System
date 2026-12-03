@@ -1,0 +1,31 @@
+
+# Node modules
+**/node_modules/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# React build files
+client/dist/
+client/build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python cache (if applicable)
+__pycache__/
+*.pyc
+
+# Virtual environments (if applicable)
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
